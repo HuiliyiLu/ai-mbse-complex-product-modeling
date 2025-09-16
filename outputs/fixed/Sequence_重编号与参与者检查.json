@@ -1,0 +1,29 @@
+{
+  "diagram_type": "Sequence",
+  "participants": [
+    {
+      "name": "A",
+      "type": "component"
+    },
+    {
+      "name": "B",
+      "type": "component"
+    }
+  ],
+  "messages": [
+    {
+      "sequence_number": 5,
+      "source": "A",
+      "target": "B",
+      "name": "m5",
+      "message_type": "sync"
+    },
+    {
+      "sequence_number": 3,
+      "source": "A",
+      "target": "B",
+      "name": "mX",
+      "message_type": "sync"
+    }
+  ]
+}

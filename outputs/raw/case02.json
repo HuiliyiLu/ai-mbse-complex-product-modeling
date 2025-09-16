@@ -1,0 +1,45 @@
+{
+  "diagram_type": "Requirements",
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "text": "System shall monitor a defined work area for personnel entry."
+    },
+    {
+      "id": "REQ-02",
+      "text": "When a person enters a dangerous area, system must stop the robot within 500 ms."
+    },
+    {
+      "id": "REQ-03",
+      "text": "System must display at least three statuses to the operator interface panel: green for safe operation, yellow for warning, and red for danger/stopped."
+    },
+    {
+      "id": "REQ-04",
+      "text": "The robot must be stopped reliably through a physically secure relay device certified by safety authorities."
+    },
+    {
+      "id": "REQ-05",
+      "text": "The system must be restarted manually on-site after an emergency stop by authorized personnel."
+    }
+  ],
+  "relationships": [
+    {
+      "source": "REQ-01",
+      "target": "REQ-02",
+      "type": "deriveReqt",
+      "confidence": 0.98
+    },
+    {
+      "source": "REQ-04",
+      "target": "REQ-02",
+      "type": "satisfy",
+      "confidence": 1.0
+    },
+    {
+      "source": "REQ-05",
+      "target": "REQ-03",
+      "type": "verify",
+      "confidence": 0.95
+    }
+  ]
+}

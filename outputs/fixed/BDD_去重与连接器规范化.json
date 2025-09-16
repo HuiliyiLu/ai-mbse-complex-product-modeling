@@ -1,0 +1,22 @@
+{
+  "diagram_type": "BDD",
+  "elements": [
+    {
+      "id": "B1",
+      "name": "A",
+      "stereotype": "block"
+    },
+    {
+      "id": "B2",
+      "name": "B",
+      "stereotype": "block"
+    }
+  ],
+  "connectors": [
+    {
+      "source": "B1",
+      "target": "B2",
+      "type": "composition"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "diagram_type": "Requirements",
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "text": "System shall continuously monitor at least one defined work area for personnel entry."
+    },
+    {
+      "id": "REQ-02",
+      "text": "When a worker enters a danger zone, system must stop the robot within 500 ms."
+    }
+  ],
+  "relationships": [
+    {
+      "source": "REQ-01",
+      "target": "REQ-02",
+      "type": "deriveReqt",
+      "confidence": 0.98
+    },
+    {
+      "source": "REQ-02",
+      "target": "",
+      "type": "satisfy",
+      "confidence": 0.99,
+      "relationship": {
+        "id": "REQ-04"
+      }
+    },
+    {
+      "source": "REQ-05",
+      "target": "",
+      "type": "verify",
+      "confidence": 0.95,
+      "relationship": {
+        "id": "REQ-02"
+      }
+    }
+  ]
+}

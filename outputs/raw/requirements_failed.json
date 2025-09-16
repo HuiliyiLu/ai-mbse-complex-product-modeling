@@ -1,0 +1,45 @@
+{
+"diagram_type": "Requirements",
+"requirements": [
+{
+"id": "REQ-01",
+"text": "System shall monitor defined work areas for personnel entry."
+},
+{
+"id": "REQ-02",
+"text": "When personnel enters a dangerous area, system must stop the robot within 500 ms."
+},
+{
+"id": "REQ-03",
+"text": "System must display at least three statuses: safe operation (green), warning (yellow), and danger/stopped (red) via Operator Interface Panel."
+},
+{
+"id": "REQ-04",
+"text": "Reliable disconnection mechanism shall be implemented to disconnect robot power through a safety-certified physical safety relay, refining REQ-02."
+},
+{
+"id": "REQ-05",
+"text": "After emergency stop, the system shall require manual reset via Operator Interface Panel."
+}
+],
+"relationships": [
+{
+"source": "REQ-01",
+"target": "REQ-02",
+"type": "deriveReqt",
+"confidence": 0.98
+},
+{
+"source": "REQ-04",
+"target": "REQ-02",
+"type": "refine",
+"confidence": 0.99
+},
+{
+"source": "REQ-05",
+"target": null,
+"type": "satisfy",
+"confidence": 0.95
+}
+]
+}

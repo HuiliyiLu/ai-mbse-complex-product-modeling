@@ -1,0 +1,27 @@
+{
+  "diagram_type": "Requirements",
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "text": "R1"
+    },
+    {
+      "id": "REQ-02",
+      "text": "R2"
+    }
+  ],
+  "relationships": [
+    {
+      "source": "REQ-01",
+      "target": "REQ-02",
+      "type": "refine",
+      "confidence": 0.7
+    },
+    {
+      "source": "REQ-02",
+      "target": "REQ-01",
+      "type": "trace",
+      "confidence": 0.7
+    }
+  ]
+}
